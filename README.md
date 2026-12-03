@@ -10,6 +10,7 @@ LeetCode solutions
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manju-harini/Java-Problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Manju-harini/Java-Problem/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Manju-harini/Java-Problem/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/Manju-harini/Java-Problem/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -33,4 +34,8 @@ LeetCode solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Manju-harini/Java-Problem/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->

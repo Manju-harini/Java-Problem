@@ -14,10 +14,12 @@ LeetCode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manju-harini/Java-Problem/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Manju-harini/Java-Problem/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manju-harini/Java-Problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Prefix Sum
 |  |
@@ -27,4 +29,8 @@ LeetCode solutions
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/Manju-harini/Java-Problem/tree/master/1672-richest-customer-wealth) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->

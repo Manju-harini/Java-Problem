@@ -21,6 +21,7 @@ LeetCode solutions
 | ------- |
 | [0009-palindrome-number](https://github.com/Manju-harini/Java-Problem/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
+| [0412-fizz-buzz](https://github.com/Manju-harini/Java-Problem/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manju-harini/Java-Problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/Manju-harini/Java-Problem/tree/master/2235-add-two-integers) |
 ## Prefix Sum
@@ -35,8 +36,10 @@ LeetCode solutions
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
+| [0412-fizz-buzz](https://github.com/Manju-harini/Java-Problem/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Manju-harini/Java-Problem/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Manju-harini/Java-Problem/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->

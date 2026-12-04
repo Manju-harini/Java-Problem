@@ -7,6 +7,7 @@ LeetCode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Manju-harini/Java-Problem/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/Manju-harini/Java-Problem/tree/master/0035-search-insert-position) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manju-harini/Java-Problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Manju-harini/Java-Problem/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Manju-harini/Java-Problem/tree/master/1672-richest-customer-wealth) |
@@ -51,4 +52,8 @@ LeetCode solutions
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Manju-harini/Java-Problem/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Manju-harini/Java-Problem/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->

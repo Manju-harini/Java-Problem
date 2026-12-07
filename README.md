@@ -10,6 +10,7 @@ LeetCode solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manju-harini/Java-Problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Manju-harini/Java-Problem/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Manju-harini/Java-Problem/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/Manju-harini/Java-Problem/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Manju-harini/Java-Problem/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Manju-harini/Java-Problem/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Manju-harini/Java-Problem/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -71,4 +72,12 @@ LeetCode solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Manju-harini/Java-Problem/tree/master/0088-merge-sorted-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manju-harini/Java-Problem/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Manju-harini/Java-Problem/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->

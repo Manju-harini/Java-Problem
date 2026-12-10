@@ -56,6 +56,7 @@ LeetCode solutions
 | [0013-roman-to-integer](https://github.com/Manju-harini/Java-Problem/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/Manju-harini/Java-Problem/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/Manju-harini/Java-Problem/tree/master/0412-fizz-buzz) |
+| [0709-to-lower-case](https://github.com/Manju-harini/Java-Problem/tree/master/0709-to-lower-case) |
 ## Simulation
 |  |
 | ------- |
